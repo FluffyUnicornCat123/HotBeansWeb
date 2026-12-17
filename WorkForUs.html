@@ -1,0 +1,82 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hot Beans - Work For Us</title>
+    <link rel="stylesheet" type="text/css" href="Unit6_Style.css" />
+    <script src="validation.js" defer></script>
+</head>
+<body style="background-image: url('cutecoffee.jpg'); background-position: center center; background-size: cover; background-repeat: no-repeat; background-attachment: fixed; min-height: 100vh; margin: 0;" bgcolor="#efebe9" text="#3e2723">
+    <div class="topnav">
+        <a href="index.html">Home Page</a>
+        <a href="CompanyProfile.html">About Us</a>
+        <a href="Employees.html">Our Employees</a>
+        <a href="ContactUs.html">Contact Us</a>
+        <a href="WorkForUs.html">Work For Us</a>
+        <a href="login.html">Log In</a>
+    </div>
+    <table width="100%" style="background-color: rgba(62, 39, 35, 0.8);" cellpadding="25" cellspacing="0" border="2" bordercolor="#3e2723">
+        <tr>
+            <td align="center">
+                <font face="Trebuchet MS, Arial, sans-serif" size="7" color="#ffffff"><b>Hot Beans - Work For Us</b></font>
+            </td>
+        </tr>
+    </table>
+    <br><br>
+    <div style="position: absolute; left: 25px; top: 210px;">
+        <img src="logohotbeans.png" alt="Hot Beans Logo" width="350">
+    </div>
+    <table align="center" width="550" border="2" bordercolor="#3e2723" style="background-color: rgba(109, 76, 65, 0.8);" cellpadding="18" cellspacing="0">
+        <tr>
+            <td align="center">
+                <font face="Trebuchet MS, Arial, sans-serif" size="5" color="#ffffff"><b> Apply For Work</b></font>
+            </td>
+        </tr>
+    </table>
+    <br>
+    <table align="center" width="550" border="2" bordercolor="#3e2723" style="background-color: rgba(215, 204, 200, 0.8);" cellpadding="35" cellspacing="0">
+        <tr>
+            <td align="center">
+                <font face="Trebuchet MS, Arial, sans-serif" size="6" color="#3e2723"><b>Vacancy Application Form</b></font><br><br>
+
+                <div class="row"></div>
+                <div class="columnleft"></div>
+                <div class="columncentre"></div>
+                <h1> Work For The Hot Beans Company</h1>
+                <h2> Please complete the following online application form</h2>
+                <h2>All fields marked with a * are required</h2>            
+                <form name="VacancyApplicationForm" action="ThankYou.html" onsubmit="return ValidateVacancyForm()" novalidate>
+                    <label for="fname">First Name:</label>
+                    <input id="fname" name="fname"><span id="fNameError" class="Error"></span><br>
+                    <label for="sname">Last Name:</label>
+                    <input id="sname" name="sname"><span id="sNameError" class="Error"></span><br>
+
+                    <p>Are you a UK resident?</p>
+                    <input type="radio" id="ukResidentYes" name="ukResident" value="Yes"><label for="ukResidentYes">Yes</label>
+                    <input type="radio" id="ukResidentNo" name="ukResident" value="No"><label for="ukResidentNo">No</label>
+                    <span id="ukResidentError" class="Error"></span><br>
+
+                    <label for="telNo">Telephone:</label>
+                    <input type="tel" id="telNo" name="telNo"><span id="telNoError" class="Error"></span><br>
+
+                    <p><label for="JobType">Select the job</label></p>
+                    <select name="JobType" id="JobType">
+                        <option value="" disabled selected hidden>-- Choose a job --</option>
+                        <option value="Junior Web Developer">Junior Web Developer</option>
+                        <option value="Senior Web Developer">Senior Web Developer</option>
+                        <option value="Web Analyst">Web Analyst</option>
+                    </select><br>
+                    <span id="JobTypeError" class="Error"></span>
+                    <p>
+                        <label for="txtAnyOtherInfo">Other information to support your application</label><br>
+                        <textarea id="txtAnyOtherInfo" name="txtAnyOtherInfo"
+                                  rows="4" cols="50"></textarea>
+                    </p>
+                    <p><button type="submit">Apply Now</button></p>
+                </form>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>

@@ -1,0 +1,150 @@
+﻿body {
+    margin: 10px;
+    background-image: url('shopbg.jpg'); 
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    /***************** Style the header******************* */
+    /* Create two equal columns that floats next to each other */
+    .HeaderColumnLeft {
+    background-image: url('logohotbeans.png');
+    background-repeat: no-repeat;
+    float: left;
+    width: 40%;
+    height: 22vh;
+}
+/* Create two equal columns that floats next to each other */
+.HeaderColumnRight {
+    overflow: auto;
+    background-color: #f5ced8;
+    float: right;
+    height: 20vh;
+    width: 60%;
+    opacity: 0.8;
+}
+/* Clear floats after the columns */
+.HeaderRow:after {
+    content: "";
+    display: table;
+    clear: both;
+    background-color: #814f46;
+}
+.HeaderTitle {
+        padding-top:20px;
+        text-align:center;
+        font-family: 'MS Reference Sans Serif';
+        font-style: italic;
+        font-size: 4vh;}
+.HeaderText {
+    padding-top: 10px;
+    text-align: center;
+    font-family: 'MS Reference Sans Serif';
+    font-style: italic;
+    font-size: 2vh;}
+/***************** Style the nav bar******************* */
+/* The navbar container */
+.topnav {
+    overflow: hidden;
+    background-color: #814f46;
+}
+    /* Navbar links */
+    .topnav a {
+        float: left;
+        display: normal;
+        color: #402213;
+        text-align: center;
+        padding: 2vh 6vh;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 2vh;
+        width: 18vh;
+    }
+        /* Links - change color on hover */
+        .topnav a:hover {
+            background-color: #f6cfd6;
+            color: #925c5d;
+        }
+
+/***************** Style the main part of the page******************* */
+/* Create three equal columns that floats next to each other */
+.columnLeft {
+    display: inline-block;
+    width: 30vh;
+}
+
+/* Create three equal columns that floats next to each other */
+.columnCentre {
+    display: inline-block;
+    width: 100vh;
+    height: 30em;
+    border-style: ridge;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: #f5cfd6;
+    opacity: 0.8;
+}
+
+/* Create three equal columns that floats next to each other */
+.columnRight {
+    display: inline-block;
+    width: 22vh;
+    margin-left: 20px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* Clear floats after the columns */
+.row:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/***************** Style the page elements******************* */
+/*style used for the list on the home page to make sure that images align correctly.*/
+ul {
+    display: inline-block;
+    text-align: center;
+}
+
+li {
+    text-align: left;
+}
+
+/*style used for the paragraph on the company profile page*/
+.ProfileText {
+    display: inline-block;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+.Error{
+    color:red;
+    font-weight:bold;
+}
+
+/* Responsive layout */
+/* Smaller desktop PCs and laptops */
+@media screen and (max-width: 1366px) {
+    .column {
+        width: 33.33%;
+    }
+}
+
+/* Tablets and small laptops */
+@media screen and (max-width: 1024px) {
+    .column {
+        width: 50%;
+    }
+}
+
+/* Mobile phones */
+@media screen and (max-width: 600px) {
+    .column {
+        width: 100%;
+        height: auto;
+    }
+}
